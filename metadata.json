@@ -1,0 +1,6 @@
+{
+  "name": "AP G-FLN 2.0 — 75-Day Action Plan & Practice Studio",
+  "description": "Official Government of Andhra Pradesh Department of School Education (LEAP & SCERT-AP) G-FLN 2.0 75-Day Action Plan portal for Grades 1–2 and Grades 3–5 with day-wise timetables, customizable practice sheets, and teacher notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
